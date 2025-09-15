@@ -1,44 +1,3 @@
-// import express, { Request, Response } from "express";
-// import swaggerUi from "swagger-ui-express";
-// import { openApiSpec } from "./openapi";
-// import { CreateUserSchema, UserResponseSchema } from "./schema/userschema";
-// import { z } from "zod";
-// import crypto from "crypto";
-// import { validate } from "./middleware/validate";
-
-// const app = express();
-// app.use(express.json());
-
-// // Serve Swagger UI
-// app.use("/docs", swaggerUi.serve, swaggerUi.setup(openApiSpec));
-
-// // In-memory DB
-// const users: z.infer<typeof UserResponseSchema>[] = [];
-
-// // Endpoint
-// app.post(
-//   "/users",
-//   validate(CreateUserSchema), // validation of req
-//   (req: Request, res: Response) => {
-//     let data = req.body; // parsed data
-
-//     const newUser = { id: crypto.randomUUID(), ...data };
-//     users.push(newUser);
-
-//     return res.status(201).json(newUser);
-//   }
-// );
-
-// app.get("users");
-
-// app.listen(3000, () => {
-//   console.log("Server running at http://localhost:3000");
-//   console.log("Swagger docs at http://localhost:3000/docs");
-// });
-
-// ======
-
-// src/index.ts
 import express, { Request, Response } from "express";
 import swaggerUi from "swagger-ui-express";
 import { openApiSpec } from "./openapi";
@@ -47,7 +6,6 @@ import {
   UserIdSchema,
   CreateUserSchema,
   UpdateUserSchema,
-  UserResponseSchema,
 } from "./schema/userschema";
 import crypto from "crypto";
 const app = express();
