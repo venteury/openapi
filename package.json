@@ -1,0 +1,24 @@
+{
+  "name": "openapi",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Vishal",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node dist/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@asteasolutions/zod-to-openapi": "^8.1.0",
+    "crypto": "^1.0.1",
+    "express": "^5.1.0",
+    "swagger-ui-express": "^5.0.1",
+    "zod": "^4.1.8"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/swagger-ui-express": "^4.1.8"
+  }
+}
